@@ -67,7 +67,8 @@ Group changes by the reason they belong together. Keep coupled implementation,
 tests, migrations, generated artifacts, and dependency lockfiles together when
 one would be incomplete without the others. Separate genuinely independent
 behaviour, maintenance, documentation, or formatting changes. Prefer a few
-coherent commits over micro-commits.
+coherent commits over micro-commits. Shape the plan with the
+`incremental-commits` skill.
 
 For each planned commit, provide:
 

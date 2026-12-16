@@ -106,6 +106,12 @@ User-invoked. Reviews the code you ask for, or the current diff, for
 simplifications that leave net less code (overdefensive checks, one-time
 helpers, redundant tests) and applies them.
 
+### `incremental-commits`
+
+Used automatically whenever commits are made, and by `draft-commits` when it
+plans them. Breaks work into a stack of right-sized commits, each building on
+the last and reviewable on its own.
+
 ### `api-docs-pass`
 
 User-invoked. Runs an inline API and documentation pass on the code you ask
