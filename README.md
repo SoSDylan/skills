@@ -100,6 +100,18 @@ Implements a specification as one PR with sequential ticket agents on one shared
 branch and worktree, automatically committing workflow-owned changes in a linear
 history.
 
+### `simplify`
+
+User-invoked. Reviews the code you ask for, or the current diff, for
+simplifications that leave net less code (overdefensive checks, one-time
+helpers, redundant tests) and applies them.
+
+### `api-docs-pass`
+
+User-invoked. Runs an inline API and documentation pass on the code you ask
+for, or the current diff, written as public developer documentation, with
+idiomatic Go names.
+
 ### `distill-to-docs`
 
 Distills non-derivable session lessons into the appropriate project agent docs after your review.
